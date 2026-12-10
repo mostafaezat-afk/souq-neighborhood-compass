@@ -155,7 +155,8 @@
 .eyebrow { color:var(--primary); font-size:12px; font-weight:700; margin-bottom:8px; }
 .hero-market { position:relative; overflow:hidden; height:380px; background:var(--secondary); width:min(1200px,calc(100% - 48px)); margin:20px auto 0; border-radius:24px; box-shadow:var(--shadow-card); }
 .hero-market>img { width:100%; height:100%; object-fit:cover; object-position:center 55%; }
-.hero-market::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.18) 45%, rgba(0,0,0,.62) 100%); }
+.hero-market::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,.22) 45%, rgba(0,0,0,.68) 100%); }
+.hero-content h1,.hero-content p,.hero-content .eyebrow { text-shadow:0 1px 10px rgba(0,0,0,.55); }
 .hero-content { position:absolute; inset:0; z-index:1; display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; width:min(1200px,calc(100% - 48px)); margin:auto; padding-bottom:36px; color:#fff; }
 .hero-content .eyebrow { color:oklch(0.88 0.12 75); }
 .hero-content h1 { font-family:var(--font-display); font-size:42px; line-height:1.6; max-width:500px; }
